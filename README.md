@@ -1,2 +1,7 @@
-# ai_practice_repo
-This repo is where I document my journey into AI/ML.   It contains experiments, small projects, and notes as I explore different concepts.
+# Search
+
+Search is an importent thing in ai and i start to first learn differents type of search algorithm such as DFS,BFS and more ...
+
+## DFS (Depth First Search)
+
+## BFS (breath First Search)
